@@ -22,7 +22,7 @@ Want a 3-line example mapped to [Company]'s [process]? Reply "send" and I'll sha
 FOLLOW-UP (day 3):
 Hi [First name], I drafted that example anyway: [one concrete finding + number]. Want the full version, or should I close the loop?
 
-Rule: one real trigger, one pain, one peer number. If a bracket needs guessing, cut the line."""
+Fill rule: one real trigger, one pain, one peer number. If a bracket needs guessing, cut the line."""
 
 
 def main():
