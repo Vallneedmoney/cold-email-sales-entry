@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cold email formula any sales team can send.
 
-Writes the reusable formula to /output/entry.txt.
+Writes the reusable cold email formula to /output/entry.txt.
 Standard library only, deterministic: the same bytes every run.
 """
 import os
